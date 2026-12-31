@@ -22,7 +22,11 @@ function mostrarinicio() {
   editor.style.display = 'none';
   urna.style.display = 'none';
   livro.style.display = 'none';
-  btninicio.style.display = 'none'
+  btninicio.style.display = 'none';
+  btneditor.style.display = 'inline';
+  btnurna.style.display = 'inline';
+  btnlivro.style.display = 'inline'
+  btnchat.style.display = 'inline';
 };
 function mostrarChat() {
   chat.style.display = 'block';
