@@ -81,6 +81,10 @@ const leis = [
 ];
 const arealeis = document.getElementsByClassName('lei');
 const itemLei1= arealeis[0].children;
+const itemLei2 = arealeis[1].children;
 itemLei1[0].innerHTML = leis[0].nome;
 itemLei1[1].innerHTML = leis[0].info;
 itemLei1[2].innerHTML = leis[0].desc;
+itemLei2[0].innerHTML = leis[1].nome;
+itemLei2[1].innerHTML = leis[1].info;
+itemLei2[2].innerHTML = leis[1].desc;
