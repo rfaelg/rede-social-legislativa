@@ -10,11 +10,11 @@
 <body>
   <main>
     <header>
-      <button type="button" id="btninicio">início</button>
-      <button type="button" id="btnchat">chat</button>
-      <button type="button" id="btneditor">editor</button>
-      <button type="button" id="btnurna">urna</button>
-      <button type="button" id="btnlivro">livro</button>
+      <button type="button" id="btninicio" onclick="mostrarinicio()">início</button>
+      <button type="button" id="btnchat" onclick="mostrarChat()">chat</button>
+      <button type="button" id="btneditor" onclick="mostrarEditor()">editor</button>
+      <button type="button" id="btnurna"  onclick="mostrarUrna()">urna</button>
+      <button type="button" id="btnlivro" onclick="mostrarlivro()">livro</button>
     </header>
     <section id="inicio">
       <h1>início</h1>
@@ -26,6 +26,7 @@
       <div id="chat">
           <h2>Chat</h2>
           <hr />
+          <input type="text" id="msg" placeholder="digite sua mensagem…"/>
       </div>
     </section>
     <section>
