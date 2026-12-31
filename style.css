@@ -103,3 +103,21 @@ hr{
   font-weight: bold;
   font-size: 0.9em;
 }
+#editor button{
+  border: 1px solid;
+  border-radius: 5px;
+  background-color: transparent;
+  font-family: var(--fontetexformal);
+  font-weight: bold;
+  font-size: 0.9em;
+}
+input{
+  background-color: #C9C9C9;
+  border: none;
+  padding: 5px;
+  font-family: var(--fontetexformal);
+  border-radius: 5px;
+}
+input:hover{
+  outline: 2px #525252 solid;
+}

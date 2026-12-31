@@ -9,11 +9,13 @@ const urna = document.getElementById('urna');
 const btnurna = document.getElementById('btnurna');
 const livro = document.getElementById('livro');
 const btnlivro = document.getElementById('btnlivro');
+const editordeleis = document.getElementById('noeditor');
 // inicialmente, só o início fica visível 
 chat.style.display = 'none';
 editor.style.display = 'none';
 urna.style.display = 'none';
 livro.style.display = 'none';
+editordeleis.style.display = 'none';
 btninicio.style.display = 'none'; 
 //alternar entre seções 
 function mostrarinicio() {
@@ -131,4 +133,4 @@ function voltarpglei() {
   areapgleis[0].style.display = 'none';
   areapgleis[1].style.display = 'none';
   livro.style.display = 'block';
-}
+};
