@@ -10,23 +10,30 @@
 
 <body>
     <header>
+      <span>
       <button type="button" id="btninicio" onclick="mostrarinicio()">início</button>
       <button type="button" id="btnchat" onclick="mostrarChat()">chat</button>
       <button type="button" id="btneditor" onclick="mostrarEditor()">editor</button>
       <button type="button" id="btnurna"  onclick="mostrarUrna()">urna</button>
       <button type="button" id="btnlivro" onclick="mostrarlivro()">livro</button>
+      </span>
     </header>
     <main>
     <section id="inicio">
+      <div>
       <h1>Início</h1>
       <hr />
       <h2>Bem vindo ao [nome da rede social]</h2>
       <p>descrição</p>
+      </div>
     </section>
     <section>
       <div id="chat">
           <h2>Chat</h2>
           <hr />
+          <div id="areamsg">
+            
+          </div>
           <input type="text" id="msg" placeholder="digite sua mensagem…"/>
       </div>
     </section>
