@@ -9,12 +9,15 @@
 
 <body>
   <main>
-    <section>
-      <h1>início</h1>
-      <button type="button">chat</button>
-      <button type="button">editor</button>
+    <header>
+      <button type="button" id="btninicio">início</button>
+      <button type="button" id="btnchat">chat</button>
+      <button type="button" id="btneditor">editor</button>
       <button type="button">urna</button>
       <button type="button">livro</button>
+    </header>
+    <section id="inicio">
+      <h1>início</h1>
       <hr />
       <h2>Bem vindo ao [nome da rede social]</h2>
       <p>descrição</p>
@@ -57,7 +60,7 @@
       </div>
     </section>
     <section>
-      <div class="livro">
+      <div id="livro">
         <h2>Livro de leis…</h2>
         <input type="text" id="pesquisar" placeholder="pesquisar lei…"/>
         <hr />
@@ -84,6 +87,7 @@
       <p class="conteudopglei"></p>
     </section>
   </main>
+  <script src="script.js"></script>
 </body>
 
 </html>
