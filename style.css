@@ -45,4 +45,61 @@ hr{
   border: 3px dashed #00000082;
   border-radius: 10px;
   margin: 5px;
+  min-height: 30vh;
+  max-height: 30vh;
+  overflow-y: auto;
+}
+#urna .aprovarlei{
+  background-color: #00B136;
+  border: none;
+  padding: 5px;
+  font-size: 1.3em;
+  font-family: var(--fontetexformal);
+  font-weight: bold;
+  border-radius: 5px;
+}
+#urna .rejeitarlei{
+  background-color: #D50000;
+  border: none;
+  padding: 5px;
+  font-size: 1.3em;
+  font-family: var(--fontetexformal);
+  font-weight: bold;
+  border-radius: 5px;
+}
+.projetolei{
+  background-color: #BEBEBE;
+  margin: 5px;
+  border-radius: 10px;
+  min-width: 247;
+  min-height: 271;
+}
+#containerpl{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 8px;
+}
+#containerpl > *{
+  flex: 0 0 auto;
+  max-width: 60vw;
+}
+.lei{
+  background-color: #BEBEBE;
+  margin: 5px;
+  border-radius: 10px;
+}
+.pglei{
+  background-color: #F1F1F1;
+  padding: 10px;
+  border-radius: 10px;
+}
+.pglei > button{
+  border: 1px solid;
+  border-radius: 5px;
+  background-color: transparent;
+  font-family: var(--fontetexformal);
+  font-weight: bold;
+  font-size: 0.9em;
 }
