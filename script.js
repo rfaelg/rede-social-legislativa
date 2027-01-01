@@ -48,6 +48,7 @@ function mostrarEditor(){
   urna.style.display = 'none';
   livro.style.display = 'none';
   inicio.style.display = 'none';
+  editordeleis.style.display = 'none';
   btninicio.style.display = 'inline';
   btnchat.style.display = 'inline';
   btnurna.style.display = 'inline';
@@ -77,6 +78,14 @@ function mostrarlivro() {
   btneditor.style.display = 'inline';
   btnurna.style.display = 'inline';
   btnlivro.style.display = 'none';
+};
+function abrirEditor(param) {
+  editordeleis.style.display = 'block';
+  livro.style.display = 'none';
+  chat.style.display = 'none';
+  editor.style.display = 'none';
+  urna.style.display = 'none';
+  inicio.style.display = 'none';
 };
 // leis do livro
 const leis = [

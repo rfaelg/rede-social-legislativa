@@ -121,3 +121,6 @@ input{
 input:hover{
   outline: 2px #525252 solid;
 }
+h3:hover, p:hover{
+  outline: none;
+}
